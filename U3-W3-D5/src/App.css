@@ -1,0 +1,229 @@
+ :root {
+  --bg-dark: #121212;
+  --bg-sidebar: #000;
+  --text-primary: #fff;
+  --text-secondary: #aaa;
+  --accent: #ff2d55;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-dark);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: var(--text-primary);
+}
+
+/* Layout */
+.navbar {
+  background-color: #2c2c2c;
+}
+
+/* Di default (mobile e tablet) navbar e sidebar sono nascoste */
+.navbar,
+.sidebar {
+  display: none;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.sidebar {
+  background-color: #252526;
+  padding-top: 10px;
+  padding: 1rem 2rem 2rem;
+  min-width: 300px;
+  border-right: solid rgb(43, 43, 43);
+}
+
+.sidebar a {
+  display: block;
+  padding: 0.5rem 0;
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.sidebar a.active,
+.sidebar a:hover {
+  color: var(--accent);
+}
+
+.main-content {
+  flex: 1;
+  padding: 1rem;
+  background-color: #1d1e1a;
+}
+
+/* Topbar visibile solo mobile e tablet */
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--bg-sidebar);
+  padding: 0.5rem 1rem;
+}
+
+.topbar button {
+  background: none;
+  border: none;
+  color: var(--accent);
+  font-size: 0.9rem;
+}
+
+.section-title {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.section-scroll {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+}
+
+.card {
+  min-width: 150px;
+  background-color: transparent;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.card h6 {
+  margin: 0.3rem 0 0;
+  font-size: 0.9rem;
+}
+
+.card p {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+/* Explore buttons */
+.explore-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.7rem;
+}
+
+.explore-btn {
+  background-color: #1c1c1e;
+  border: none;
+  padding: 1rem;
+  text-align: left;
+  color: var(--text-primary);
+  font-weight: 500;
+  border-radius: 8px;
+}
+
+.explore-btn span {
+  float: right;
+  color: var(--accent);
+}
+
+/* Footer */
+footer {
+  margin-top: 2rem;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  border-top: 1px solid #222;
+  padding-top: 1rem;
+  background-color: #2b2c26;
+}
+
+footer a {
+  text-decoration: none;
+  color: #727274;
+}
+
+/* Desktop ≥ 992px */
+@media (min-width: 992px) {
+  .app-container {
+    flex-direction: row;
+  }
+
+  .sidebar {
+    display: block; /* Sidebar solo desktop */
+  }
+
+  .navbar {
+    display: block; /* Navbar solo desktop */
+  }
+
+  .topbar {
+    display: none; /* Topbar nascosta su desktop */
+  }
+
+  .main-content {
+    padding: 1rem;
+    padding-left: 2rem;
+  }
+
+  .explore-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.lente {
+  top: 9px;
+  left: 7px;
+}
+
+.icona {
+  top: 9px;
+}
+
+.form-control {
+  background-color: #272822 !important;
+  color: white;
+}
+
+.form-control::placeholder {
+  color: #cecccc !important;
+}
+
+.apple {
+  color: white;
+  font-size: 2em;
+}
+.apple1 {
+  color: rgb(255, 255, 255);
+  font-size: 2em;
+  padding-left: 180px;
+  padding-right: 180px;
+}
+.bgApple{
+  background-color: #505051;
+}
+
+.ContCardNew {
+  cursor: pointer;
+}
+
+.Nota {
+  color: #505051;
+  font-size: 8em;
+  margin-left: 35px;
+}
+
+.CardNew {
+  background-color: #323232 !important;
+}
+
+.btnEXP {
+  background-color: #242424;
+}
+.traccia{
+  color: gray;
+  cursor: pointer;
+  font-size: 1.5em;
+}
+img {
+  cursor: pointer;
+}
